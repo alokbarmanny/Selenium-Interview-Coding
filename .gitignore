@@ -1,0 +1,17 @@
+/target/
+.classpath
+.settings/org.eclipse.core.resources.prefs
+test-output/
+.settings/org.eclipse.jdt.core.prefs
+org.eclipse.jdt.core.prefs
+/target/*
+target/*
+
+# Browser drivers - Selenium Manager downloads these automatically
+*driver*.exe
+IEDriverServer*.exe
+Drivers/
+.classpath
+.project
+.settings
+.vscode
